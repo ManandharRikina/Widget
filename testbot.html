@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple HTML Page</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #2c3e50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    main {
+      max-width: 800px;
+      margin: 30px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #333;
+    }
+
+    p {
+      line-height: 1.6;
+      color: #555;
+    }
+
+    button {
+      background-color: #3498db;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background-color: #217dbb;
+    }
+
+    footer {
+      margin-top: 40px;
+      text-align: center;
+      padding: 15px;
+      background: #eee;
+      color: #666;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Welcome to My Simple Page</h1>
+  </header>
+
+  <main>
+    <h2>About This Page</h2>
+    <p>
+      This is a simple HTML file with internal CSS styling.
+      You can use this template for practice or small projects.
+    </p>
+
+    <button>Click Me</button>
+  </main>
+
+  <footer>
+    <p>© 2026 Simple HTML Example</p>
+  </footer>
+  
+
+<script>
+(function () {
+  if (window.__BIZCHAT_INITIALIZED__) return;
+  window.__BIZCHAT_INITIALIZED__ = true;
+
+  var script = document.createElement('script');
+  script.src = 'https://widget.bizchat-ai.com/dist/bizchat.js';
+  script.async = true;
+
+  script.onload = function () {
+    if (!window.BizChat || !window.BizChat.init) return;
+
+    window.BizChat.init({
+      USER_ID: '019c030e-3e04-7000-8f2c-41a418f8311e',
+      TITLE: 'sweetie',
+      API_KEY: 'cba2b73ba81da00d7750255e09f6f8f6'
+    });
+  };
+
+  document.head.appendChild(script);
+})();
+</script>
+
+</body>
+</html>
